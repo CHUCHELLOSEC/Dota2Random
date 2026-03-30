@@ -1,7 +1,7 @@
 import java.util.Random;
 class RandomDotaHeroAndColor {
     public static void main(String[] args) {
-        // Массив всех героев Dota 2 (актуально на 2025 год)
+        // Массив всех героев Dota 2 (актуально на 2025 год).
         String[] heroes = {
                 "Anti-Mage", "Axe", "Bane", "Bloodseeker", "Crystal Maiden", "Drow Ranger", "Earthshaker",
                 "Juggernaut", "Mirana", "Morphling", "Shadow Fiend", "Phantom Lancer", "Puck", "Pudge",
